@@ -1,0 +1,40 @@
+html, body{
+    height:100%;
+    width: 100%;
+    background-color: rgb(70, 95, 147);
+}
+/* .b1{
+    
+    background : linear-gradient(135 deg, #3561c0b2, #092d7bb6);
+} */
+.button{
+    padding:20px;
+    margin:0 1px;
+    border:2px solid black;
+    border-radius: 15px;
+    cursor: pointer;
+    width: 60px;
+}
+.row{
+    margin:5px 0;
+
+}
+.row button{
+    background-color: #FFFFFF;
+    color:#111827;
+}
+.row input{
+    font-size: 23px;
+    margin-top:10px;
+    padding:7px 0px;
+    border:2px solid black;
+    border-radius: 20px;
+    width: 255px;
+    height: 42px;
+}
+.container{
+    background-color: black;
+    width:300px;
+    height:28em;
+    border-radius: 25px;
+}
